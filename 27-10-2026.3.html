@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+     .relative
+    {
+height: 400px;
+width: 800px;
+border: 3px solid yellow;
+background-color: red;
+position: relative;
+top: 100px;
+z-index: 6;
+    }
+ .absolute
+{
+    position: absolute;
+    height: 100px;
+    width: 200px;
+    background-color: purple;+
+    border: 2px solid yellow;
+    left:60px;
+    z-index: 2;
+
+}
+.box3
+{
+    height: 400px;
+    width: 500px;
+    background-color: blue;
+    border: 2px solid yellow;
+    z-index: 4;
+}
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="relative"> the div element has position :relative </div>
+    <div class="absolute"> this div element has position :absolute</div>
+    <div class="box3">     box3</div>
+
+</body>
+</html>
